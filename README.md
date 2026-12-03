@@ -1,6 +1,6 @@
 # RoadGuard — download
 
-**One payment, yours for good. KES 500. Works on two phones.**
+**One payment, yours for good. KES 200. Works on two phones.**
 
 This repository exists only to host the signed Android build. The source stays
 private.
@@ -21,7 +21,7 @@ Download the APK from the latest release:
 
 **https://github.com/surfockingshelbybruv6/roadguard-downloads/releases/latest/download/roadguard.apk**
 
-Android 8 or newer. Your phone will warn about installing from outside Play.
+Android 10 or newer. Your phone will warn about installing from outside Play.
 That is expected: choose **Allow from this source**, then install.
 
 ## What you get
