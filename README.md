@@ -7,13 +7,15 @@ private.
 
 ## Buy
 
-1. Pay **KES 500** by M-Pesa: **Buy Goods → till 3622242**.
-2. You get an M-Pesa SMS with a 10-character confirmation code.
-3. Open **https://licence.roadguard.workers.dev** and paste that code.
-4. We check the payment against the M-Pesa statement, then your activation code
-   appears on a private status page. Payments are checked by hand, so allow a
-   little time.
-5. Install the APK below, open RoadGuard and enter the activation code.
+1. Open **https://licence.roadguard.workers.dev**.
+2. Pay **KES 200** with **M-Pesa or a card** on Paystack's secure checkout.
+3. Your activation code appears on the page immediately after Paystack confirms
+   the payment. Keep that page: it is the only place that shows the code again.
+4. Install the APK below, open RoadGuard and enter the activation code.
+
+There is no manual payment step and no waiting for a payment to be matched.
+Paystack is the only payment method; RoadGuard never sees your card number,
+CVV or M-Pesa PIN.
 
 ## Install
 
@@ -21,14 +23,18 @@ Download the APK from the latest release:
 
 **https://github.com/surfockingshelbybruv6/roadguard-downloads/releases/latest/download/roadguard.apk**
 
-Android 10 or newer. Your phone will warn about installing from outside Play.
-That is expected: choose **Allow from this source**, then install.
+Requires **Android 10 or newer**. Your phone will warn about installing from
+outside Play. That is expected: choose **Allow from this source**, then install.
+
+The release also carries the versioned APK, the Play upload bundle and
+`SHA256SUMS` for checking the download.
 
 ## What you get
 
+- A one-time, perpetual licence for up to **two Android phones**.
 - A 24-hour licence lease that renews in the background while you use the app.
 - The same activation code restores RoadGuard after a reinstall or on a new
-  phone (two phones per code).
+  phone. If both slots are in use, retire the old phone in the app first.
 - Free updates from the same release page.
 
 ## Legal
@@ -41,8 +47,7 @@ That is expected: choose **Allow from this source**, then install.
 
 ## Support
 
-Open your claim status page first: it shows whether the payment has been
-matched. If it has not, send the M-Pesa confirmation code and the phone number
-you paid from to the address in the terms.
+Email **surhelix@gmail.com** or call **+254702199669**. Include your Paystack
+receipt or order reference and your phone model if the app will not activate.
 
 We never ask for your M-Pesa PIN, card details or a password.
